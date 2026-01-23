@@ -38,16 +38,6 @@ The challenge (hosted on Kaggle) involved:
 
 
 
-#### 📂 Repository Structure
-
-IITG.ai-Task---Ayush-Mishra/
-│
-├── README.md
-├── Task 1.ipynb
-├── Task 2.ipynb
-├── atlantis_citizens_final.csv
-├── predictions.csv
-└── test_atlantis_hidden.csv
 
 
 
