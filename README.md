@@ -118,7 +118,7 @@ I experimented with classical ML models such as:
 
 \- Best-performing model trained on full dataset  
 
-\- Predictions generated for `test.csv`  
+\- Predictions generated for `test_atlantis_hidden.csv`  
 
 \- Saved output as `predictions.csv` 
 
