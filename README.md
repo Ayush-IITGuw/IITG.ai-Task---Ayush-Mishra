@@ -28,7 +28,7 @@ The challenge (hosted on Kaggle) involved:
 
 \- Generating predictions for the hidden test set  
 
-\- Submitting a final `submission.csv` to Kaggle
+\- Submitting a final `predictions.csv` to Kaggle
 
 
 
@@ -120,5 +120,5 @@ I experimented with classical ML models such as:
 
 \- Predictions generated for `test.csv`  
 
-\- Saved output as `submission.csv` 
+\- Saved output as `predictions.csv` 
 
